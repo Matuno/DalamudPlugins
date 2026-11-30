@@ -84,5 +84,33 @@
     "DownloadLinkTesting": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/StoryLens/1.0.2.0.zip",
     "LastUpdate": 1793141143,
     "Changelog": "Added the Story Lens logo and updated the author credit to Matuno. Tracking and quest inference are unchanged."
+  },
+  {
+    "Author": "Matuno",
+    "Name": "Kewwie-o-Clock",
+    "InternalName": "KewwieOClock",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "A floating, resizable analog clock with LT, ST, and ET buttons for local, server, and Eorzean time. Use /kewwieclock to toggle it and right-click the dial for options.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Matuno/Kewwie-o-Clock",
+    "Tags": [
+      "clock",
+      "time",
+      "overlay"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "A resizable analog clock for local, server, and Eorzean time.",
+    "AcceptsFeedback": true,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/KewwieOClock/0.1.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/KewwieOClock/0.1.0.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/KewwieOClock/0.1.0.0.zip",
+    "LastUpdate": 1796072556,
+    "Changelog": "Initial release with a resizable round dial, transparent surround, LT/ST/ET buttons, and a separate options window."
   }
 ]

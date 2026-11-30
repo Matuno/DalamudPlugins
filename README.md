@@ -6,7 +6,7 @@ Add this URL under **Dalamud Settings → Experimental → Custom Plugin Reposit
 https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/repo.json
 ```
 
-Save the settings, open the plugin installer, and search for **Party Scout**, **Glamour Browser**, or **Story Lens**.
+Save the settings, then open the plugin installer and search for the plugin you want.
 
 ## Plugins
 
@@ -15,7 +15,7 @@ Save the settings, open the plugin installer, and search for **Party Scout**, **
 - [Glamour Browser](https://github.com/Matuno/GlamourBrowser) — browse gear model groups, compare variants, save favourites and preview dyes in the Fitting Room.
 
 - [Story Lens](https://github.com/Matuno/StoryLens) — estimate FC members' story progress, follow possible quest steps and see quest objective markers in the world.
-
+- [Kewwie-o-Clock](https://github.com/Matuno/Kewwie-o-Clock) — show local, server, or Eorzean time on a resizable analog clock.
 
 ## Updating a plugin
 
