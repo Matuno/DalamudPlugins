@@ -3,8 +3,8 @@
     "Author": "Matuno",
     "Name": "Party Scout",
     "InternalName": "PartyScout",
-    "AssemblyVersion": "0.1.10.0",
-    "Description": "Find parties that match your goals, see who's playing, and keep an eye on friends. Get alerts or opt in to automatic party switching.",
+    "AssemblyVersion": "0.1.11.0",
+    "Description": "Find parties that match your goals, see who's playing, and keep an eye on friends. Review better matches and join through Party Finder.",
     "ApplicableVersion": "any",
     "Tags": [
       "party finder",
@@ -21,11 +21,11 @@
     "RepoUrl": "https://github.com/Matuno/PartyScout",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/PartyScout/0.1.10.0.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/PartyScout/0.1.10.0.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/PartyScout/0.1.10.0.zip",
-    "LastUpdate": 1795116604,
-    "Changelog": "Match cards show job icons and eligible slots at a glance. Watch resumes after area changes and switches off when you enter a duty."
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/PartyScout/0.1.11.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/PartyScout/0.1.11.0.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/Matuno/DalamudPlugins/main/plugins/PartyScout/0.1.11.0.zip",
+    "LastUpdate": 1797089614,
+    "Changelog": "Set healer and DPS composition rules per search, hide a recruiter's listings, and refresh matches in the background. Review the roster and join through Party Finder."
   },
   {
     "Author": "Matuno",
